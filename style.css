@@ -1,0 +1,63 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #fafafa;
+  color: #222;
+  margin: 20px;
+}
+h2 { 
+  text-align: center; color: #111; 
+}
+form {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  padding: 14px;
+  width: 340px;
+  margin: 12px auto;
+}
+input[type="text"],
+input[type="password"],
+input[type="file"] {
+  width: 100%;
+  padding: 6px;
+  margin-top: 6px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+input[type="submit"] {
+  background: #0073e6;
+  color: #fff;
+  border: none;
+  padding: 8px 12px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+input[type="submit"]:hover { 
+  background: #005bb5; 
+}
+a { 
+  color: #0073e6; text-decoration: none; 
+}
+a:hover { 
+  text-decoration: underline; 
+}
+table {
+  border-collapse: collapse;
+  width: 100%;
+  background: #fff;
+  margin-top: 12px;
+}
+th, td {
+  border: 1px solid #d0d0d0;
+  padding: 8px;
+  text-align: center;
+}
+.error { 
+  color: #c00; text-align: center; margin: 8px 0; 
+}
+.success { 
+  color: #0a0; text-align: center; margin: 8px 0; 
+}
+.container-left {
+  width: 340px;
+  margin-left: 0;
+}
